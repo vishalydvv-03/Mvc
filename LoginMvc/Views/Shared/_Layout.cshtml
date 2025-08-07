@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"] - My App</title>
+</head>
+<body>
+    <header>
+        <h1>My JWT Demo App</h1>
+        <nav>
+            <a href="/Auth/Register">Register</a> |
+            <a href="/Auth/Login">Login</a>
+        </nav>
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+    <footer>
+        <p>&copy; 2025</p>
+    </footer>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
